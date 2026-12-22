@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portofolio Kayyisu Willyani</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 5 5'%3E%3Cpath fill='%23FF4F9A' d='M0 4h1v1H0z'/%3E%3Cpath fill='%231FCB7A' d='M1 3h1v2H1z'/%3E%3Cpath fill='%232B4DFF' d='M2 2h1v3H2z'/%3E%3Cpath fill='%23FFB020' d='M3 1h1v4H3z'/%3E%3Cpath fill='%236B3DF5' d='M4 0h1v5H4z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/gaya.css">
+<link rel="stylesheet" href="css/aplikasi.css">
+</head>
+<body>
+<main id="panggung"></main>
+
+<nav id="kendali" aria-label="Kendali presentasi">
+  <span id="jam" hidden></span>
+  <button type="button" id="b-detail" class="kata" hidden>Detail</button>
+  <button type="button" id="b-daftar" aria-label="Daftar proyek (0)" title="Daftar proyek (0)" data-ikon="daftar"></button>
+  <button type="button" id="b-waktu" aria-label="Penunjuk waktu (T)" title="Penunjuk waktu (T)" aria-pressed="false" data-ikon="waktu"></button>
+  <button type="button" id="b-penuh" aria-label="Layar penuh (F)" title="Layar penuh (F)" data-ikon="penuh"></button>
+  <button type="button" id="b-mundur" aria-label="Mundur" title="Mundur" data-ikon="kembali"></button>
+  <button type="button" id="b-maju" aria-label="Maju" title="Maju" data-ikon="maju"></button>
+</nav>
+
+<div id="catatan" role="status" hidden></div>
+<section id="detail" role="dialog" aria-modal="true" tabindex="-1">
+  <button type="button" id="b-tutup" aria-label="Tutup detail (Esc)" title="Tutup detail (Esc)" data-ikon="tutup"></button>
+  <div id="isi-detail"></div>
+</section>
+<div id="ringkas"></div>
+<p id="kabar" class="tersembunyi" aria-live="polite"></p>
+<noscript>Website ini memerlukan JavaScript.</noscript>
+
+<script src="js/data.js"></script>
+<script src="js/tampilan.js"></script>
+<script src="js/demo.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
